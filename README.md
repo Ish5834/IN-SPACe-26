@@ -12,11 +12,12 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 | Parameter | Specification |
 | :--- | :--- |
 | **Target Apogee** | e.g., 1,000 m AGL |
-| **Dry / Wet Mass** | e.g., X.X kg / X.X kg |
-| **Airframe Material** | e.g., Fibreglass / Carbon Fibre / Kraft Phenolic |
-| **Dimensions** | e.g., Length: XX cm \| OD: XX mm |
-| **Recovery System** | e.g., Dual-deployment (Drogue + Main) |
-| **Competition Result** | e.g., Finalist / Top 10 / Best Recovery Design |
+| **Apogee Achieved** | 947 m |
+| **Dry Mass** | 8.74 kg |
+| **Airframe Material** | PVC, PLA, Carbon Fiber reinforced PLA, Aluminium |
+| **Dimensions** | OD: 16 cm |
+| **Recovery System** | Single Main Side Ejection |
+| **Competition Result** | Qualified & Launched on Pad |
 
 ---
 
@@ -24,10 +25,8 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 As the **Airframe & Recovery Lead**, I owned the structural integrity of the launch vehicle and its safe return:
 * **Airframe Design & Fabrication:** Designed the fuselage, nosecone, and fin can in [CAD Tool, e.g., SolidWorks/Fusion 360]. Performed composite layups / machining and tolerance checks.
-* **Structural Analysis:** Ran FEA / hand calculations for aerodynamic loads, buckling, and fin flutter safety margins in [Tool, e.g., Ansys/MATLAB].
-* **Recovery System Engineering:** Sized the drogue and main parachutes for target descent rates (e.g., X m/s under main). Designed the ejection charge bay and shock-cord mounting hardware.
-* **Testing & Integration:** Led ground ejection tests, parachute drop tests, and cross-subsystem integration with avionics and propulsion.
-* **Team Leadership:** Managed a sub-team of X members, tracked CDR/FRR deliverables, and coordinated vendor sourcing and manufacturing timelines.
+* **Recovery System Engineering:** Sized the main parachute for target descent rates (e.g., X m/s under main). Designed the ejection charge bay and shock-cord mounting hardware.
+* **Team Leadership:** Managed a sub-team of 5-6 members, tracked CDR/FRR deliverables, and coordinated vendor sourcing and manufacturing timelines.
 
 ---
 
