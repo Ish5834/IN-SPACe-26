@@ -25,8 +25,7 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 * **[Preliminary Design Review (PDR)](docs/MachV_PDR.pdf)** — Initial sizing, trade studies, and concept selection.
 * **[Critical Design Review (CDR)](docs/MachV_CDR.pdf)** — Finalized CAD, material selection, simulations, and recovery calculations.
-* **[Flight Readiness Review (FRR)](docs/MachV_FRR.pdf)** — Pre-launch checklists, ground test results, and safety sign-offs.
-* **[Simulations & Calculations](simulations/)** — OpenRocket `.ork` files, descent rate spreadsheets, and structural plots.
+* **[Simulations & Calculations](simulations/)** — OpenRocket `.ork` file.
 
 ---
 
