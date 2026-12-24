@@ -1,7 +1,7 @@
 # Mach-V Rocketry — IN-SPACe'26
 
-![Hero Banner](media/rocket-hero.jpg)
-*Team Mach-V rocket at [Test Site / Launch Site / Static Display].*
+![Hero Banner](media/<img width="1280" height="854" alt="image" src="https://github.com/user-attachments/assets/b27c9d90-7654-4c9b-a7be-21351867e48b" />
+.jpg)
 
 An engineering archive documenting my work as **Airframe & Recovery Lead** for **Team Mach-V** during the **IN-SPACe Model Rocketry India Student Competition 2026**. This repository contains design reports, simulation outputs, fabrication logs, and testing milestones.
 
