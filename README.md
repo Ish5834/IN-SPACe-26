@@ -11,7 +11,7 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 | Parameter | Specification |
 | :--- | :--- |
-| **Target Apogee** | e.g., 1,000 m AGL |
+| **Target Apogee** | 1,000 m |
 | **Apogee Achieved** | 947 m |
 | **Dry Mass** | 8.74 kg |
 | **Airframe Material** | PVC, PLA, Carbon Fiber reinforced PLA, Aluminium |
@@ -41,9 +41,12 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 ## Media & Testing Gallery
 
-| Fabrication | Ground Test | Launch Day |
-| :---: | :---: | :---: |
-| ![Airframe](media/airframe.jpg) | ![Ejection Test](media/ejection-test.gif) | ![Launch](media/launch.jpg) |
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7cd9d8f5-2dc2-4698-9b88-acbed3db8f12" />
+<img width="963" height="1280" alt="image" src="https://github.com/user-attachments/assets/033f6d74-85ec-4726-9d1f-6eebffee7bf4" />
+
+https://github.com/user-attachments/assets/e92593ed-4019-42ef-b7c7-2dd25814b7a4
+
+
 
 
 ---
