@@ -1,6 +1,6 @@
 # Mach-V Rocketry — IN-SPACe'26
 
-<img width="1280" height="854" alt="image" src="https://github.com/user-attachments/assets/b27c9d90-7654-4c9b-a7be-21351867e48b" />
+<img width="640" height="428" alt="image" src="https://github.com/user-attachments/assets/b27c9d90-7654-4c9b-a7be-21351867e48b" />
 
 
 An engineering archive documenting my work as **Airframe & Recovery Lead** for **Team Mach-V** during the **IN-SPACe Model Rocketry India Student Competition 2026**. This repository contains design reports, simulation outputs, fabrication logs, and testing milestones.
@@ -41,8 +41,8 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 ## Media & Testing Gallery
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7cd9d8f5-2dc2-4698-9b88-acbed3db8f12" />
-<img width="963" height="1280" alt="image" src="https://github.com/user-attachments/assets/033f6d74-85ec-4726-9d1f-6eebffee7bf4" />
+<img width="480" height="640" alt="image" src="https://github.com/user-attachments/assets/7cd9d8f5-2dc2-4698-9b88-acbed3db8f12" />
+<img width="482" height="640" alt="image" src="https://github.com/user-attachments/assets/033f6d74-85ec-4726-9d1f-6eebffee7bf4" />
 
 https://github.com/user-attachments/assets/e92593ed-4019-42ef-b7c7-2dd25814b7a4
 
@@ -52,5 +52,5 @@ https://github.com/user-attachments/assets/e92593ed-4019-42ef-b7c7-2dd25814b7a4
 ---
 
 ## Connect & Acknowledgements
-* Thanks to **Team Mach-V**, our faculty advisor(s), and our sponsors.
-* Feel free to reach out on [LinkedIn](https://linkedin.com/in/your-profile) for questions about the airframe design or recovery testing.
+* Thanks to **Team Mach-V**, our faculty advisors, and our sponsors.
+* Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/isha-bhavesh-shah/) for questions about the airframe design or recovery testing.
