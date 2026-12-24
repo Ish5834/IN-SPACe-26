@@ -35,7 +35,7 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 * **[May-July 2026] — Concept & Sizing:** Finalized mission profile and completed PDR.
 * **[August-October 2026] — Manufacturing & Sub-assembly:** Completed airframe layup, fin alignment, and bulkhead integration.
 * **[September-October 2026] — Recovery Ground Testing:** Conducted tests to experiment with multiple ejection systems.
-* **[November 202X] — Launch:** Participated in IN-SPACe'26 launch operations at Kushinagar, UP.
+* **[November 2026] — Launch:** Participated in IN-SPACe'26 launch operations at Kushinagar, UP.
 
 ---
 
