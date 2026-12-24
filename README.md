@@ -25,7 +25,7 @@ An engineering archive documenting my work as **Airframe & Recovery Lead** for *
 
 * **[Preliminary Design Review (PDR)](docs/IN_SPACe_MODEL_ROCKETRY_PDR.pdf)** — Initial sizing, trade studies, and concept selection.
 * **[Critical Design Review (CDR)](docs/IN_SPACe_MODEL_ROCKETRY_CDR.pdf)** — Finalized CAD, material selection, simulations, and recovery calculations.
-* **[Simulations & Calculations](docs/rocket (1).ork)** — OpenRocket `.ork` file.
+* **[Simulations & Calculations](docs/rocket(1).ork)** — OpenRocket `.ork` file.
 
 ---
 
